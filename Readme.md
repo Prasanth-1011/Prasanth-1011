@@ -12,74 +12,6 @@ My work spans application architecture, frontend development, backend API develo
 
 ---
 
-## Development Approach
-
-I approach development by focusing on building applications that are modular, secure, scalable, maintainable, and performant, while continuously learning the engineering principles behind each layer.
-
-## Frontend
-- Component architecture and reusable UI design
-- Web accessibility (WCAG) and semantic HTML
-- State management and data flow
-- Responsive design and cross-device compatibility
-- Rendering performance and optimization
-
-## Backend
-- REST API design and resource modeling
-- Modular service architecture
-- Business logic organization and separation of concerns
-- Request validation and centralized error handling
-- Asynchronous programming and concurrency
-
-## Application Security
-- Authentication and authorization
-- Session management and JWT-based authentication
-- Role-based access control (RBAC)
-- Password hashing and secure credential handling
-- HTTP security headers and Helmet configuration
-- Input validation and injection prevention
-- Rate limiting, CORS, and CSRF protection
-
-## Databases
-- Data modeling and schema design
-- Entity relationships and data normalization
-- Database indexing and query optimization
-- Transactions and data integrity
-- Database access control and secure query construction
-
-## API Integrations
-- External API and third-party service integration
-- API authentication and credential management
-- Data transformation and serialization
-- Pagination, filtering, and sorting
-- Timeouts, retries, and rate-limit handling
-- Resilient service communication and failure handling
-
-## Testing
-- Unit testing
-- Integration testing
-- REST API testing
-- End-to-end testing
-- Authentication and authorization testing
-- Debugging and regression testing
-
-## Performance & Architecture
-- Caching strategies
-- Frontend bundle and backend response optimization
-- Database query performance
-- Modular and maintainable architecture
-- Clean code and separation of concerns
-- Scalability, reliability, and resource management
-
-## Deployment & Infrastructure
-- Environment configuration and environment variables
-- Secrets management and secure configuration
-- Production builds and deployment workflows
-- CI/CD pipelines and automated testing
-- HTTPS and TLS configuration
-- Application logging, monitoring, and error tracking
-
----
-
 ## Technical Skills
 
 **Frontend:**
@@ -156,15 +88,15 @@ A full-stack shopping platform built around product discovery, filtering, authen
 * Full-stack application architecture
 * Cloud-based media management
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB, JWT, Cloudinary
+**Technologies:** React.js, Node.js, Express.js, MongoDB, JWT, Cloudinary API
 
 ---
 
 ### 3. Secure Blog Application
 
-[Repository](https://github.com/Prasanth-1011/Blog-Application) | [Live Application](https://blog-application-firebase.vercel.app/)
+[Repository](https://github.com/Prasanth-1011/Blog-Application/tree/development) | [Live Application](https://blog-application-firebase.vercel.app/)
 
-A full-stack blogging platform designed around authenticated content management, Markdown support, image uploads, and dynamic routing.
+A full-stack blogging platform designed around authenticated content management, Markdown support, multer - cloudinary image uploads, and dynamic routing.
 
 **Key Features**
 
@@ -175,7 +107,84 @@ A full-stack blogging platform designed around authenticated content management,
 * Content management
 * Responsive application interface
 
-**Technologies:** React.js, JavaScript, Firebase, Markdown
+**Technologies:** React.js, Tailwind CSS, TypeScript, Firebase, Zod, Cloudinary API
+
+---
+
+## Development Approach
+
+I approach development by focusing on building applications that are modular, secure, scalable, maintainable, and performant, while continuously learning the engineering principles behind each layer.
+
+## Frontend
+- Component architecture and reusable UI design
+- Web accessibility (WCAG) and semantic HTML
+- State management and data flow
+- Responsive design and cross-device compatibility
+- Rendering performance and optimization
+
+## Backend
+- REST API design and resource modeling
+- Modular service architecture
+- Business logic organization and separation of concerns
+- Request validation and centralized error handling
+- Asynchronous programming and concurrency
+
+## Application Security
+- Authentication and authorization
+- Session management and JWT-based authentication
+- Role-based access control (RBAC)
+- Password hashing and secure credential handling
+- HTTP security headers and Helmet configuration
+- Input validation and injection prevention
+- Rate limiting, CORS, and CSRF protection
+
+## Databases
+- Data modeling and schema design
+- Entity relationships and data normalization
+- Database indexing and query optimization
+- Transactions and data integrity
+- Database access control and secure query construction
+
+## API Integrations
+- External API and third-party service integration
+- API authentication and credential management
+- Data transformation and serialization
+- Pagination, filtering, and sorting
+- Timeouts, retries, and rate-limit handling
+- Resilient service communication and failure handling
+
+## Testing
+- Unit testing
+- Integration testing
+- REST API testing
+- End-to-end testing
+- Authentication and authorization testing
+- Debugging and regression testing
+
+## Performance & Architecture
+- Caching strategies
+- Frontend bundle and backend response optimization
+- Database query performance
+- Modular and maintainable architecture
+- Clean code and separation of concerns
+- Scalability, reliability, and resource management
+
+## Deployment & Infrastructure
+- Environment configuration and environment variables
+- Secrets management and secure configuration
+- Production builds and deployment workflows
+- CI/CD pipelines and automated testing
+- HTTPS and TLS configuration
+- Application logging, monitoring, and error tracking
+
+---
+
+## Connect
+
+[Portfolio](https://siva-code.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/Siva-Prasanth-S)
+[LeetCode](https://leetcode.com/Prasanth-1017)
+[HackerRank](https://www.hackerrank.com/Prasanth_1017)
 
 ---
 
@@ -275,14 +284,5 @@ A responsive Udemy homepage recreation focused on structured HTML, maintainable 
 * CSS-only background switching with `:checked` selector-based interaction
 
 **Technologies:** HTML, CSS, Flexbox, Responsive Design, BEM, Material Icons
-
----
-
-## Connect
-
-[Portfolio](https://siva-prasanth-portfolio-two.vercel.app)
-[LinkedIn](https://www.linkedin.com/in/Siva-Prasanth-S)
-[LeetCode](https://leetcode.com/Prasanth-1017)
-[HackerRank](https://www.hackerrank.com/Prasanth_1017)
 
 ---
